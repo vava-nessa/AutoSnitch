@@ -51,4 +51,4 @@ The version number lives in ONE place: `package.json`. Everything else reads fro
 <!-- kandown:agent-ref -->
 ## Task management
 
-This project uses **kandown** for task management. **Always run `kandown work` when starting a new task** — it prints the current rules and board state, kept in sync with the installed CLI version. (Tasks live in `./tasks/*.md`; if you can't run the CLI, read `.kandown/AGENT_KANDOWN.md` instead.)
+This project uses **kandown** for task management. **Always run `kandown work` when starting a new task** — it prints the current rules and board state, kept in sync with the installed CLI version. (Tasks live in `./tasks/*.md`.)
